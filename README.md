@@ -26,7 +26,7 @@
 - 👯 Always open for discussion.
 - 📫 How to reach me: <a href="mailto:abhishekmahajan8285@gmail.com">abhishekmahajan8285@gmail.com</a>
 - 🥅 2025 Goals: Contribute more to Open Source projects.
-- 👨‍💻 Some of my projects are available at https://abhimahajan-portfolio.netlify.app/
+- 👨‍💻 Some of my projects are available at [https://abhimahajan-portfolio.netlify.app/](https://abhi-mahajan-portfolio.netlify.app/)
 - ⚡ Fun fact: If it works don't TOUCH it || Unstable electron.
 
 
