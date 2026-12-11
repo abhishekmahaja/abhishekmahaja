@@ -13,14 +13,23 @@
 </p>
 
 
-<!-- HEADER -->
+
+# 💫 01101000 01101001 👋, I'm Abhishek
+
+<!-- Original Cover Image -->
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/cover-thompson.png" alt="Cover Image" />
+</p>
+
+<!-- Animated Header -->
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:2563EB&height=220&section=header&text=Abhishek%20Mahajan&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20SaaS%20Engineering&descAlignY=55&descSize=18" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Former+Lead+Full+Stack+Developer;AI+Voice+Agent+Development;SaaS+%26+Multi-Tenant+Architecture;Healthcare+%26+IoT+Solutions;Building+Scalable+Digital+Products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Former+Lead+Full+Stack+Developer;AI+Voice+Agent+Development;SaaS+%26+Multi-Tenant+Architecture;Healthcare+%26+IoT+Solutions;Building+Scalable+Digital+Products;Open+Source+Enthusiast" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -42,189 +51,68 @@
 
 <img src="https://komarev.com/ghpvc/?username=abhishekmahaja&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" />
 
+<img src="https://img.shields.io/github/followers/abhishekmahaja?style=for-the-badge&logo=github&label=Followers&color=2563EB" />
+
 </div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img width="100%" src="https://github-profile-trophy.vercel.app/?username=abhishekmahaja&theme=radical&no-frame=true&margin-w=10&column=4" alt="GitHub Trophies" />
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Full Stack Developer with approximately 3 years of professional experience building scalable, secure, and business-driven software solutions.
+<img align="right" width="300" src="coding-freak.gif" alt="Coding Animation" />
 
-My expertise spans AI-powered applications, SaaS platforms, healthcare systems, real-time communication, IoT monitoring, and third-party integrations.
+I'm a **Full Stack Developer** with approximately 3 years of professional experience building scalable, secure, and intelligent software solutions.
 
-- 💼 Currently working as a **Full Stack Developer at Balman Infotech**.
-- 🚀 Previously worked as a **Lead Full Stack Developer at SYSTALDYN**.
-- 🎙️ Currently building **Weeber — a multilingual AI voice agent platform**.
-- 🏗️ Experienced in software architecture, database design, and multi-tenant systems.
-- 🔗 Experienced in payment gateways, third-party APIs, and secure application integrations.
-- 🌐 Building intelligent, scalable, and connected digital products.
-- 🤝 Open to technical discussions, collaborations, and innovative projects.
+- 💼 Currently working at **Balman Infotech**.
+- 🚀 Former **Lead Full Stack Developer at SYSTALDYN**.
+- 🎙️ Currently building **Weeber — AI Voice Agent Platform**.
+- 🏥 Working on healthcare applications and integrations.
+- 🌐 Building SaaS, PaaS and multi-tenant platforms.
+- 🤖 Exploring AI agents, LLMs and intelligent automation.
+- ⚡ Working with real-time communication and IoT systems.
+- 🏗️ Passionate about system design and software architecture.
+- 🧪 Working with Playwright and API automation.
+- 🤝 Open to collaboration and open-source contributions.
+- 📫 Reach me at **abhishekmahajan8285@gmail.com**.
+- ⚡ Fun fact: If it works, don't TOUCH it!
 
----
-
-## 💼 Professional Experience
-
-### 🏢 Balman Infotech
-
-**Full Stack Developer**  
-`April 2026 — Present`
-
-- Developing healthcare software solutions for Bloom Health.
-- Implementing third-party insurance integrations.
-- Integrating Stripe-based membership and subscription workflows.
-- Building secure cross-application communication.
-- Integrating Google Business Profile and review management.
-- Implementing medication workflows with Healtistic Pharmacy.
-- Designing software architecture, ER diagrams, and database schemas.
-- Developing maintainable backend services and REST APIs.
-
-### 🏢 SYSTALDYN
-
-**Lead Full Stack Developer**  
-`December 2023 — April 2026`
-
-- Led full-stack application development.
-- Developed real-time air, water, and heat monitoring systems.
-- Built IoT dashboards for sensor data visualization.
-- Developed multi-client synchronized communication systems.
-- Built WhatsApp-style messaging applications and chatbots.
-- Worked with Node.js, WebSockets, and Three.js.
-- Designed application architecture and database structures.
-- Developed business management and service-based applications.
-
----
-
-## 🚀 Featured Projects
-
-### 🎙️ Weeber — AI Voice Agent Platform
-
-> In Development
-
-A multilingual AI-powered voice agent platform designed for intelligent conversations, automated workflows, and business communication.
-
-**Key Features**
-
-- Real-time AI voice conversations.
-- Multilingual speech recognition and synthesis.
-- Visual workflow builder.
-- AI model integrations.
-- Telephony integrations.
-- Vector-based knowledge retrieval.
-- Subscription and payment workflows.
-- WhatsApp and email integrations.
-
-**Technology Stack**
-
-`Bun` `Hono` `TypeScript` `React 19` `Vite` `Tailwind CSS` `TanStack Query` `React Flow` `Drizzle ORM` `Supabase` `PostgreSQL` `pgvector`
-
-**AI & Communication Integrations**
-
-`Vercel AI Gateway` `Deepgram` `Sarvam AI` `ElevenLabs` `Soniox` `Cartesia` `Twilio` `Plivo` `Exotel` `Telnyx` `Dodo Payments` `Resend`
-
----
-
-### 🏥 Bloom Health — Healthcare Platform
-
-Healthcare application development focused on secure integrations and connected healthcare workflows.
-
-**Key Contributions**
-
-- Third-party insurance integration.
-- Stripe membership and subscription management.
-- Secure cross-application integrations.
-- Pharmacy and medication workflows.
-- Google Business Profile integration.
-- Database architecture and ER diagram design.
-
----
-
-### 🛠️ OnIt Services — Service Management Platform
-
-A digital service management platform connecting customers, service centers, and technicians.
-
-**Key Features**
-
-- Admin, service center, and customer dashboards.
-- Technician and service management.
-- Service booking and ticket management.
-- Real-time technician tracking.
-- Razorpay payment integration.
-- OTP-based service completion.
-- Flipkart service workflow integration.
-- Role-based access management.
-
----
-
-### 🌐 FlowNexus Technology — SaaS & IoT Solutions
-
-A hardware and software initiative focused on connected devices, business automation, and multi-tenant platforms.
-
-**Key Features**
-
-- Multi-tenant organization management.
-- Role-based access control.
-- CRM dashboards.
-- Real-time sensor monitoring.
-- Hardware and software integration.
-- Custom web and mobile application solutions.
-
-**Website:** [flownexus.cloud](https://www.flownexus.cloud)
-
----
-
-### 💬 Real-Time Communication Platform
-
-- WhatsApp-style messaging.
-- Multi-client synchronized communication.
-- Real-time message delivery.
-- Chatbot integrations.
-- Interactive Three.js experiences.
-- Event-driven communication.
-
----
-
-## 🏗️ Engineering Expertise
-
-<div align="center">
-
-| Domain | Expertise |
-|---|---|
-| Full Stack Development | End-to-end web application development |
-| Backend Engineering | REST APIs, authentication, modular services |
-| Software Architecture | System design, ER diagrams, database modeling |
-| Artificial Intelligence | AI voice agents, LLM integrations, vector search |
-| SaaS Development | Multi-tenancy, RBAC, subscriptions |
-| Real-Time Systems | WebSockets, Socket.IO, live data synchronization |
-| IoT Development | Sensor integration and monitoring dashboards |
-| Payment Integrations | Stripe, Razorpay, Dodo Payments |
-| API Integrations | Healthcare, telephony, pharmacy, third-party services |
-| Testing | Playwright, API testing, Postman |
-
-</div>
+<br clear="all"/>
 
 ---
 
 ## 💻 Technology Stack
 
-### Programming Languages
+### 👨‍💻 Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,c,cpp,solidity&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,c,cpp,solidity&theme=dark" />
 </p>
 
-### Frontend Development
+### 🎨 Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,bootstrap,threejs&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,bootstrap,threejs&theme=dark" />
 </p>
 
+![React 19](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
-![React Flow](https://img.shields.io/badge/React_Flow-FF0072?style=for-the-badge&logoColor=white)
+![React Flow](https://img.shields.io/badge/React_Flow-FF0072?style=for-the-badge)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge)
 
-### Backend Development
+### ⚙️ Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,bun,express,flask&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,bun,express,flask&theme=dark" />
 </p>
 
 ![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
@@ -232,11 +120,12 @@ A hardware and software initiative focused on connected devices, business automa
 ![REST API](https://img.shields.io/badge/REST_API-2563EB?style=for-the-badge)
 ![Zod](https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
 
-### Databases & ORM
+### 🗄️ Databases & ORM
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,prisma,firebase&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,prisma,firebase&theme=dark" />
 </p>
 
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
@@ -250,8 +139,11 @@ A hardware and software initiative focused on connected devices, business automa
 ![Sarvam AI](https://img.shields.io/badge/Sarvam_AI-FF6B35?style=for-the-badge)
 ![Soniox](https://img.shields.io/badge/Soniox-2563EB?style=for-the-badge)
 ![Cartesia](https://img.shields.io/badge/Cartesia-7C3AED?style=for-the-badge)
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-10B981?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM_Integration-10B981?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge)
 ![Vector Search](https://img.shields.io/badge/Vector_Search-0E7490?style=for-the-badge)
+![Speech to Text](https://img.shields.io/badge/Speech_to_Text-2563EB?style=for-the-badge)
+![Text to Speech](https://img.shields.io/badge/Text_to_Speech-0891B2?style=for-the-badge)
 
 ### 📞 Telephony & Communication
 
@@ -269,43 +161,123 @@ A hardware and software initiative focused on connected devices, business automa
 ![Dodo Payments](https://img.shields.io/badge/Dodo_Payments-7C3AED?style=for-the-badge)
 ![Xero](https://img.shields.io/badge/Xero-13B5EA?style=for-the-badge&logo=xero&logoColor=white)
 ![Google APIs](https://img.shields.io/badge/Google_APIs-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![OAuth](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
 
-### ☁️ Cloud & DevOps
+### 🔗 Blockchain & Web3
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,vercel,netlify,nginx&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=solidity,ethereum&theme=dark" />
+</p>
+
+![Hardhat](https://img.shields.io/badge/Hardhat-181717?style=for-the-badge&logoColor=yellow)
+![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
+![Hedera](https://img.shields.io/badge/Hedera-2A3A49?style=for-the-badge)
+![Blockchain](https://img.shields.io/badge/Blockchain-0E0E0E?style=for-the-badge)
+
+### 🔌 IoT & Hardware
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,cpp&theme=dark" />
+</p>
+
+![IoT](https://img.shields.io/badge/Internet_of_Things-00979D?style=for-the-badge)
+![Sensors](https://img.shields.io/badge/Sensor_Integration-2563EB?style=for-the-badge)
+![Real Time](https://img.shields.io/badge/Real_Time_Monitoring-10B981?style=for-the-badge)
+
+### ☁️ Cloud, Hosting & DevOps
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,gitlab,vercel,netlify,nginx&theme=dark" />
 </p>
 
 ![Railway](https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### 🧪 Testing & Development Tools
+### 🧪 Testing & Automation
 
-<p>
-<img src="https://skillicons.dev/icons?i=postman,vscode,arduino,figma&theme=dark" />
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![API Testing](https://img.shields.io/badge/API_Testing-FF6C37?style=for-the-badge)
+![E2E Testing](https://img.shields.io/badge/E2E_Testing-2563EB?style=for-the-badge)
+![Ngrok](https://img.shields.io/badge/Ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white)
+
+### 🛠️ Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,figma,arduino,ps&theme=dark" />
 </p>
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![API Testing](https://img.shields.io/badge/API_Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Ngrok](https://img.shields.io/badge/Ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white)
+![CodeSandbox](https://img.shields.io/badge/CodeSandbox-000000?style=for-the-badge&logo=codesandbox&logoColor=white)
+![CodePen](https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white)
+![CodeBlocks](https://img.shields.io/badge/Code_Blocks-000000?style=for-the-badge)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
 ---
 
-## 🌐 Live Applications
+## 🚀 Live Applications
 
-| Project | Live Link |
-|---|---|
-| FlowNexus Technology | [Visit Website](https://www.flownexus.cloud) |
-| Personal Portfolio | [Visit Portfolio](https://abhimahajan-portfolio.netlify.app/) |
-| Multi-Organization Live Dashboard | [Live Demo](https://multicompanylivedatashow.netlify.app/) |
-| Project Management | [Live Demo](https://project-management-five-gamma.vercel.app/) |
-| Study Notion | [Live Demo](https://study-notion-mern-stack.netlify.app/) |
-| FareHub | [Live Demo](https://myfareshub.netlify.app/) |
-| Travel Package | [Live Demo](https://travel-in-package.netlify.app/) |
-| GIF Generator | [Live Demo](https://randamgifsgenerator.netlify.app/) |
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="140">
+      <a href="https://www.flownexus.cloud">
+        <img src="https://img.icons8.com/fluency/48/domain.png" width="45" alt="FlowNexus" /><br/>
+        <b>FlowNexus</b>
+      </a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://abhimahajan-portfolio.netlify.app/">
+        <img src="https://img.icons8.com/fluency/48/domain.png" width="45" alt="Portfolio" /><br/>
+        <b>Portfolio</b>
+      </a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://randamgifsgenerator.netlify.app/">
+        <img src="https://img.icons8.com/fluency/48/domain.png" width="45" alt="GIF Generator" /><br/>
+        <b>GIF Generator</b>
+      </a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://multicompanylivedatashow.netlify.app/">
+        <img src="https://img.icons8.com/fluency/48/domain.png" width="45" alt="Multi Org" /><br/>
+        <b>Multi Org</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140">
+      <a href="https://travel-in-package.netlify.app/">
+        <img src="https://img.icons8.com/fluency/48/domain.png" width="45" alt="Travel Package" /><br/>
+        <b>Travel Package</b>
+      </a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://myfareshub.netlify.app/">
+        <img src="https://img.icons8.com/fluency/48/domain.png" width="45" alt="FareHub" /><br/>
+        <b>FareHub</b>
+      </a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://project-management-five-gamma.vercel.app/">
+        <img src="https://img.icons8.com/fluency/48/domain.png" width="45" alt="Project Management" /><br/>
+        <b>Project Management</b>
+      </a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://study-notion-mern-stack.netlify.app/">
+        <img src="https://img.icons8.com/fluency/48/domain.png" width="45" alt="Study Notion" /><br/>
+        <b>Study Notion</b>
+      </a>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
@@ -313,33 +285,95 @@ A hardware and software initiative focused on connected devices, business automa
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhishekmahaja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhishekmahaja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekmahaja&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekmahaja&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=abhishekmahaja&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=abhishekmahaja&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 📈 GitHub Contribution Graph
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekmahaja&theme=tokyo-night&hide_border=true&area=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekmahaja&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+## 📅 GitHub Contribution Calendar
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=abhishekmahaja&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4" />
+<img width="100%" src="https://ghchart.rshah.org/38BDF8/abhishekmahaja" alt="Contribution Calendar" />
+
+</div>
+
+---
+
+## 📊 GitHub Commit Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abhishekmahaja&theme=tokyonight&utcOffset=5.5" alt="Commit Time" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhishekmahaja&theme=tokyonight" alt="Commit Statistics" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhishekmahaja&theme=tokyonight" alt="Profile Details" />
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhishekmahaja&theme=tokyonight" alt="Repositories per Language" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhishekmahaja&theme=tokyonight" alt="Most Commit Language" />
+
+</div>
+
+---
+
+## 🔥 Recent GitHub Activity
+
+<!-- RECENT-ACTIVITY:START -->
+*Recent activity will appear after the GitHub Actions workflow runs.*
+<!-- RECENT-ACTIVITY:END -->
+
+---
+
+## 🎲 Random GitHub Commit
+
+<!-- RANDOM-COMMIT:START -->
+*A random public commit will appear after the GitHub Actions workflow runs.*
+<!-- RANDOM-COMMIT:END -->
+
+---
+
+## 🐍 GitHub Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhishekmahaja/abhishekmahaja/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhishekmahaja/abhishekmahaja/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/abhishekmahaja/abhishekmahaja/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+## ✍️ Random Developer Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Developer Quote" />
 
 </div>
 
@@ -347,14 +381,62 @@ A hardware and software initiative focused on connected devices, business automa
 
 ## 🎯 Current Focus
 
-- Building production-ready AI voice agents.
-- Designing scalable SaaS and multi-tenant architectures.
-- Developing intelligent business automation workflows.
-- Exploring real-time AI and communication systems.
-- Improving system performance, security, and reliability.
-- Building reusable and maintainable software solutions.
+- 🎙️ AI Voice Agents and intelligent automation.
+- 🏗️ Scalable SaaS and multi-tenant architectures.
+- 🏥 Healthcare technology and API integrations.
+- 🌐 Real-time communication and IoT systems.
+- 🧪 Automated testing and software quality.
+- 🚀 Open-source development and modern technologies.
 
 ---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://abhimahajan-portfolio.netlify.app/">
+  <img alt="Portfolio" width="45" src="https://img.icons8.com/fluency/48/domain.png" />
+</a>
+<a href="https://x.com/AbhiMahajan_001">
+  <img alt="Twitter" width="45" src="https://img.icons8.com/color/48/twitter--v1.png" />
+</a>
+<a href="https://www.linkedin.com/in/abhishek-mahajan-451227241/">
+  <img alt="LinkedIn" width="45" src="https://img.icons8.com/color/48/linkedin.png" />
+</a>
+<a href="https://www.instagram.com/abhi_mahajan_100/">
+  <img alt="Instagram" width="45" src="https://img.icons8.com/color/48/instagram-new--v1.png" />
+</a>
+<a href="https://www.reddit.com/user/AbhiMahajan_100/">
+  <img alt="Reddit" width="45" src="https://img.icons8.com/color/48/reddit.png" />
+</a>
+<a href="mailto:abhishekmahajan8285@gmail.com">
+  <img alt="Gmail" width="45" src="https://img.icons8.com/color/48/gmail-new.png" />
+</a>
+
+</div>
+
+---
+
+## 👀 Profile Visitor Count
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=abhishekmahaja&style=for-the-badge&color=blue" alt="Visitor Counter" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Build with purpose. Design for scale. Deliver with quality.
+
+**Thanks for visiting my profile! ❤️**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:2563EB&height=120&section=footer" />
+
+</div>
+
 
 ## 🤝 Let's Connect
 
