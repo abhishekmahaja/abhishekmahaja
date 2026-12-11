@@ -77,8 +77,8 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 - 🌐 Building SaaS, PaaS and multi-tenant platforms.
 - 🤖 Exploring AI agents, LLMs and intelligent automation.
 - ⚡ Working with real-time communication and IoT systems.
-- 👨‍💻 View my [Professional Experience](https://www.linkedin.com/in/abhishek-mahajan-451227241/details/experience/).
-- 🌍 Explore my [Full Portfolio & Career Journey](https://abhimahajan-portfolio.netlify.app/).
+- 👨‍💻 View my [Professional Experience](https://drive.google.com/file/d/1d_TKKwL3JdkbW49MSt1-jTmf7CjhuF5n/view?usp=sharing).
+- 🌍 Explore my [Full Portfolio & Career Journey](https://drive.google.com/file/d/1BnbOy43GeyWpkOG91D-N3jpoXgVymteb/view?usp=sharing).
 - 🏗️ Passionate about system design and software architecture.
 - 🧪 Working with Playwright and API automation.
 - 🤝 Open to collaboration and open-source contributions.
