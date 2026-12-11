@@ -46,6 +46,8 @@
 
 </div>
 
+<!--
+
 ---
 
 ## 🏆 GitHub Trophies
@@ -57,6 +59,8 @@
 </a>
 
 </div>
+
+-->
 
 ---
 
@@ -73,6 +77,8 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 - 🌐 Building SaaS, PaaS and multi-tenant platforms.
 - 🤖 Exploring AI agents, LLMs and intelligent automation.
 - ⚡ Working with real-time communication and IoT systems.
+- 👨‍💻 View my [Professional Experience](https://www.linkedin.com/in/abhishek-mahajan-451227241/details/experience/).
+- 🌍 Explore my [Full Portfolio & Career Journey](https://abhimahajan-portfolio.netlify.app/).
 - 🏗️ Passionate about system design and software architecture.
 - 🧪 Working with Playwright and API automation.
 - 🤝 Open to collaboration and open-source contributions.
@@ -340,7 +346,7 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 
 <!-- RANDOM-COMMIT:END -->
 
----
+<!-- ---
 
 ## 🐍 GitHub Contribution Snake
 
@@ -363,6 +369,7 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 </picture>
 
 </div>
+-->
 
 ---
 
