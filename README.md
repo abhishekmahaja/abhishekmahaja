@@ -1,3 +1,4 @@
+
 # 💫 01101000 01101001 👋, I'm Abhishek
 
 <!-- Original Cover Image -->
@@ -6,17 +7,23 @@
   <img width="100%" src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/cover-thompson.png" alt="Cover Image" />
 </p>
 
-<!-- Animated Header -->
+<h1 align="center">Abhishek Mahajan</h1>
+
+<h3 align="center">
+  Full Stack Developer | AI & SaaS Engineering
+</h3>
+
+<!-- Animated Typing -->
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Former+Lead+Full+Stack+Developer;AI+Voice+Agent+Development;SaaS+%26+Multi-Tenant+Architecture;Healthcare+%26+IoT+Solutions;Building+Scalable+Digital+Products;Open+Source+Enthusiast" alt="Typing Animation" />
+  </a>
+</p>
+
+<!-- Social Badges -->
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:2563EB&height=220&section=header&text=Abhishek%20Mahajan&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20SaaS%20Engineering&descAlignY=55&descSize=18" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Former+Lead+Full+Stack+Developer;AI+Voice+Agent+Development;SaaS+%26+Multi-Tenant+Architecture;Healthcare+%26+IoT+Solutions;Building+Scalable+Digital+Products;Open+Source+Enthusiast" alt="Typing SVG" />
-</a>
-
-<br/>
 
 <a href="https://www.linkedin.com/in/abhishek-mahajan-451227241/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -43,17 +50,19 @@
 
 ## 🏆 GitHub Trophies
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img width="100%" src="https://github-profile-trophy.vercel.app/?username=abhishekmahaja&theme=radical&no-frame=true&margin-w=10&column=4" alt="GitHub Trophies" />
-  </a>
-</p>
+<div align="center">
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img width="100%" src="https://github-profile-trophy-kannan.vercel.app/?username=abhishekmahaja&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=4" alt="GitHub Trophies" />
+</a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-<img align="right" width="300" src="coding-freak.gif" alt="Coding Animation" />
+<img align="right" width="300" src="./coding-freak.gif" alt="Coding Animation" />
 
 I'm a **Full Stack Developer** with approximately 3 years of professional experience building scalable, secure, and intelligent software solutions.
 
@@ -183,7 +192,7 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 
 ### 🧪 Testing & Automation
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![API Testing](https://img.shields.io/badge/API_Testing-FF6C37?style=for-the-badge)
 ![E2E Testing](https://img.shields.io/badge/E2E_Testing-2563EB?style=for-the-badge)
@@ -269,9 +278,9 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhishekmahaja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhishekmahaja&theme=tokyonight" alt="GitHub Statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekmahaja&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Top Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhishekmahaja&theme=tokyonight" alt="Top Languages" />
 
 <br/><br/>
 
@@ -285,7 +294,7 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekmahaja&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhishekmahaja&theme=tokyonight" alt="GitHub Contribution Graph" />
 
 </div>
 
@@ -307,16 +316,6 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abhishekmahaja&theme=tokyonight&utcOffset=5.5" alt="Commit Time" />
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhishekmahaja&theme=tokyonight" alt="Commit Statistics" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhishekmahaja&theme=tokyonight" alt="Profile Details" />
-
-<br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhishekmahaja&theme=tokyonight" alt="Repositories per Language" />
-
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhishekmahaja&theme=tokyonight" alt="Most Commit Language" />
 
 </div>
@@ -326,7 +325,9 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 ## 🔥 Recent GitHub Activity
 
 <!-- RECENT-ACTIVITY:START -->
-*Recent activity will appear after the GitHub Actions workflow runs.*
+
+*Recent public commits will appear after the GitHub Actions workflow runs.*
+
 <!-- RECENT-ACTIVITY:END -->
 
 ---
@@ -334,7 +335,9 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 ## 🎲 Random GitHub Commit
 
 <!-- RANDOM-COMMIT:START -->
+
 *A random public commit will appear after the GitHub Actions workflow runs.*
+
 <!-- RANDOM-COMMIT:END -->
 
 ---
@@ -344,9 +347,19 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhishekmahaja/abhishekmahaja/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhishekmahaja/abhishekmahaja/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/abhishekmahaja/abhishekmahaja/output/github-contribution-grid-snake.svg" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/abhishekmahaja/abhishekmahaja/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/abhishekmahaja/abhishekmahaja/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    width="100%"
+    alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/abhishekmahaja/abhishekmahaja/output/github-contribution-grid-snake.svg"
+  />
 </picture>
 
 </div>
@@ -372,7 +385,7 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 - 🧪 Automated testing and software quality.
 - 🚀 Open-source development and modern technologies.
 
-</div>
+---
 
 ## 🤝 Let's Connect
 
@@ -410,7 +423,5 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 *Transforming complex business requirements into intelligent, reliable, and scalable software.*
 
 **Thanks for visiting my profile! ❤️**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:2563EB&height=120&section=footer" />
 
 </div>
