@@ -1,21 +1,5 @@
 # 💫 01101000 01101001 👋, I'm Abhishek
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/cover-thompson.png" alt="Cover Image" />
-</p>
-
-## 🏆 GitHub Trophies
-
-<p align="left"> 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=abhishekmahaja&theme=radical" alt="abhishekmahaja" />
-</a>
-</p>
-
-
-
-# 💫 01101000 01101001 👋, I'm Abhishek
-
 <!-- Original Cover Image -->
 
 <p align="center">
@@ -388,9 +372,9 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 - 🧪 Automated testing and software quality.
 - 🚀 Open-source development and modern technologies.
 
----
+</div>
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <div align="center">
 
@@ -417,55 +401,6 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 
 ---
 
-## 👀 Profile Visitor Count
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=abhishekmahaja&style=for-the-badge&color=blue" alt="Visitor Counter" />
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Build with purpose. Design for scale. Deliver with quality.
-
-**Thanks for visiting my profile! ❤️**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:2563EB&height=120&section=footer" />
-
-</div>
-
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/abhishek-mahajan-451227241/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:abhishekmahajan8285@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://x.com/AbhiMahajan_001">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-
-<a href="https://www.instagram.com/abhi_mahajan_100/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<a href="https://abhimahajan-portfolio.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-</div>
-
----
-
 <div align="center">
 
 ### 💡 Engineering Philosophy
@@ -473,6 +408,8 @@ I'm a **Full Stack Developer** with approximately 3 years of professional experi
 **Build with purpose. Design for scale. Deliver with quality.**
 
 *Transforming complex business requirements into intelligent, reliable, and scalable software.*
+
+**Thanks for visiting my profile! ❤️**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:2563EB&height=120&section=footer" />
 
